@@ -16,9 +16,10 @@ Axios HTTP client and React useRequest hook with configurable interceptors, canc
 
 ## 第一次动手
 
-1. 用 `npm install` 安装依赖，再运行 `npm run dev` 打开 Dumi 文档。安装时 `prepare` 会执行 Git hooks 和 Dumi 设置。
-2. 第一次接入从 `createRequest` 建独立实例，用自己的测试 API 发一条 GET。先在 Network 看实际 URL、请求头和响应，再看 `useRequest` 的加载与失败状态。
-3. 若接口返回 200 但 Hook 进入失败状态，重点对照响应转换与宿主数据结构。可以用 `npm test` 运行仓库已有的测试脚本。[使用指南](docs/guide.md)
+1. 运行 `npm run dev` 打开 Dumi。用自己的测试 API 发一次成功 GET 和一次返回错误的 GET，观察请求方法、实际 URL、提示以及 Hook 的加载和错误状态。
+2. 收到 200 但进入错误分支时，先比较原始响应与宿主期望的业务字段，再看响应转换和检查逻辑。
+
+[使用指南](docs/guide.md)
 
 ## 模块与工程命令
 
