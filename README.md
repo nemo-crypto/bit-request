@@ -21,6 +21,12 @@ Axios HTTP client and React useRequest hook with configurable interceptors, canc
 
 [使用指南](docs/guide.md)
 
+### 从 URL 看请求参数如何合并
+
+运行 `node --test test/query-parameters.test.mjs`，打开用例，找出带重复参数的 URL，预测解析后会返回哪个值，再与断言比较。
+
+重点对照查询参数和 URL 片段的边界，以及显式传入空 URL 时的结果。练习时使用测试里自带的数据。 [查看相关代码或说明](test/query-parameters.test.mjs)
+
 ## 模块与工程命令
 
 | 入口 | 作用 |
